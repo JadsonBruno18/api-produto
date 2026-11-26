@@ -2,6 +2,7 @@ package github.jadsonbruno18.api_produtos.provider;
 
 import github.jadsonbruno18.api_produtos.model.Produto;
 
+import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestClient;
 import com.fasterxml.jackson.databind.JsonNode;
 
@@ -9,6 +10,7 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
+@Component
 public class MercadoLivreProvider {
 
     private final RestClient restClient =
